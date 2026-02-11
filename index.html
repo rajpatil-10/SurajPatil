@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suraj Patil | Food Technologist</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="glass-nav">
+        <div class="logo">SP<span>.</span></div>
+        <ul class="nav-links">
+            <li><button onclick="showPage('home')">Home</button></li>
+            <li><button onclick="showPage('about')">About</button></li>
+            <li><button onclick="showPage('experience')">Experience</button></li>
+            <li><button onclick="showPage('projects')">Projects</button></li>
+        </ul>
+        <a href="mailto:patilsuraj6263@gmail.com" class="nav-cta">Hire Me</a>
+    </nav>
+
+    <main id="main-content">
+        <section id="home" class="page active">
+            <div class="hero-bento">
+                <div class="bento-item big intro-card">
+                    <h1>Suraj Hindurao Patil</h1>
+                    <p class="subtitle">Food Technologist | Quality Control Expert</p>
+                    <!-- <div class="badges">
+                        <span class="badge">Innovation</span>
+                        <span class="badge">Agri-Tech</span>
+                        <span class="badge">QC</span>
+                    </div> -->
+                </div>
+                <div class="bento-item small stat-card">
+                    <span class="stat-num">2+</span>
+                    <p>Key Internships</p>
+                </div>
+                <div class="bento-item small action-card" onclick="showPage('projects')">
+                    <p>View My Projects</p>
+                    <span class="arrow">→</span>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="page">
+            <h2 class="section-title">Professional Profile</h2>
+            <div class="about-bento">
+                <div class="bento-item medium bio">
+                    <h3>Objective</h3>
+                    <p>Seeking a challenging position in an organization where I can utilize my food technology knowledge and contribute to the vision through hard work and teamwork.</p>
+                </div>
+                <div class="bento-item small skills">
+                    <h3>Skills</h3>
+                    <ul>
+                        <li>Time Management</li>
+                        <li>Communication</li>
+                        <li>Teamwork</li>
+                        <li>Course on Computer Concepts(CCC)</li>
+                    </ul>
+                </div>
+                <div class="bento-item small languages">
+                    <h3>Languages</h3>
+                    <p>Marathi, Hindi, English</p>
+                </div>
+                <div class="bento-item wide education">
+                    <h3>Education</h3>
+                    <div class="edu-row">
+                        <span><strong>Diploma in Food Technology</strong> (2023)</span>
+                        <span>Govt. Polytechnic, Malvan | 77.91%</span> <br>
+
+                        <span><strong>H.S.C.</strong> (2020)</span>
+                        <span>Shri Ram Highschool Jr. College, Kuditre | 54.15%</span><br>
+
+                        <span><strong>S.S.C.</strong> (2018)</span>
+                        <span>Shri Siddhakala Highschool, Malharpeth/Sawarde | 90.20%</span>
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="experience" class="page">
+            <h2 class="section-title">Work Experience</h2>
+            <div class="exp-bento">
+                <div class="bento-item wide exp-card">
+                    <div class="exp-header">
+                        <h3>Sanjay Ghodawat Group</h3>
+                        <span class="tag">Quality Check Point-Snack food division</span>
+                    </div>
+                    <p class="date">Feb 2023 - Feb 2023</p>
+                    <p>Inplant Training focused on quality assessment protocols.</p>
+                </div>
+                <div class="bento-item wide exp-card">
+                    <div class="exp-header">
+                        <h3>DeHaat Agriculture Company</h3>
+                        <span class="tag">Production Line-Baby Corn</span>
+                    </div>
+                    <p class="date">Mar 2023 - Apr 2023</p>
+                    <p>Hands-on training in Quality Check and Production line management.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="page">
+            <h2 class="section-title">Research & Development</h2>
+            <div class="projects-bento">
+                <div class="bento-item project-card">
+                    <h3>Dragon Fruit Byproduct (Jam, Jelly & Peel powder) </h3>
+                    <p>Innovative byproduct utilization for sustainable food production.</p>
+                </div>
+                <div class="bento-item project-card">
+                    <h3>Ragi Chocolate Cookies</h3>
+                    <p>Developing nutritious, gluten-friendly snack alternatives.</p>
+                </div>
+                <div class="bento-item project-card">
+                    <h3>Cashew Apple Fenni Products</h3>
+                    <p>R&D on cashew apple processing and shelf-life extension.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
